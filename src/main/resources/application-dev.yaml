@@ -1,0 +1,15 @@
+# ── Dev profile — runs on your Mac, connects to localhost ─────────────────────
+# Active automatically when SPRING_PROFILES_ACTIVE is not set.
+# Passwords fall back to defaults so IntelliJ Just Works without a .env file.
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/wisetodo?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: ${MYSQL_PASSWORD}
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: ${REDIS_PASSWORD}
+
